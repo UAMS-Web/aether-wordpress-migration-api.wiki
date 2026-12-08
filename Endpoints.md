@@ -1,5 +1,3 @@
-Written against v0.11.3.
-
 Every route is `GET` only, lives under `/wp-json/uamswp-migration/v1`, and needs a credential ([Giving a consumer access](Giving-a-consumer-access)). Every route takes `site` ([Reading another site on a network](Reading-another-site-on-a-network)). Routes marked *paginated* take `page` and `per_page` and return `X-WP-Total` and `X-WP-TotalPages` ([Reading a live site in pages](Reading-a-live-site-in-pages)).
 
 The fields of each record are on [Response shapes](Response-shapes); the error codes on [Errors](Errors).
